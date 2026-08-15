@@ -1,0 +1,6 @@
+{
+  "name": "Sites By Wan",
+  "description": "Web design and development hero and homepage with navy and teal branding for Sites By Wan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
